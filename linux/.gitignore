@@ -1,0 +1,10 @@
+# Flutter
+flutter/ephemeral
+# Temporary and unnecessary files
+.DS_Store
+.idea/
+*.iml
+*.zip
+*.log
+build_log.txt
+log.txt
