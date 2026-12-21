@@ -23,6 +23,16 @@ Features
 | Authentication | JWT, bcrypt |
 | API Testing | Postman, pytest |
 
+As a Backend Developer and QA Contributor in this group capstone project, my responsibilities included:
+
+- Contributed to backend API development using Python and Flask.
+- Contributed to food logging and calorie-tracking functionality.
+- Worked on the future calorie intake prediction API using Linear Regression.
+- Tested 7 REST API endpoints using Postman with valid and invalid requests.
+- Wrote 31 pytest tests across four backend modules, covering food calorie lookup, food image prediction, calorie recommendations and future calorie intake prediction.
+- Helped prepare the Software Test Plan and Test Execution Report.
+- Worked with teammates on backend and Flutter integration.
+
 ## Testing
 
 - **pytest:** Automated backend testing.
