@@ -23,6 +23,13 @@ Features
 | Authentication | JWT, bcrypt |
 | API Testing | Postman, pytest |
 
+## Testing
+
+- **pytest:** Automated backend testing.
+- **Postman:** REST API testing.
+- **Test coverage:** Food calorie lookup, CNN food image prediction, calorie recommendations, and future calorie intake prediction.
+- **Run tests:** `python -m pytest tests -v`
+
 ## Project Structure
 
 - `lib/` – Flutter frontend application.
